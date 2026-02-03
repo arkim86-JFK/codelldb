@@ -12,7 +12,7 @@ lldb-stub = {path = "../lldb-stub"}
 
 backtrace = "0.3.37"
 base64 = "0.22.0"
-bytes = "1.0.0"
+bytes = "1.11.1"
 clap = {version = "4.5", default-features = false, features = ["std", "derive", "help", "usage"]}
 dotenvy = "0.15.7"
 env_logger = {version = "0.8.3", default-features = false}
